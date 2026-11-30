@@ -2223,6 +2223,335 @@
    "note": "",
    "start": 1795699794058,
    "u": 1795701413433
+  },
+  {
+   "end": 1796052072677,
+   "id": "mx3cake6ei7cm",
+   "items": [
+    {
+     "ex": "deficit-reverse-lunge",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796047585746,
+       "done": true,
+       "r": 8,
+       "r2": 8,
+       "w": 0
+      },
+      {
+       "at": 1796047721013,
+       "done": true,
+       "r": 8,
+       "r2": 8,
+       "w": 14
+      },
+      {
+       "at": 1796048058307,
+       "done": true,
+       "r": 8,
+       "r2": 8,
+       "w": 14
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 7,
+      "reps": 8,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "landmine-press",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796048069431,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 5
+      },
+      {
+       "at": 1796048182446,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 5
+      },
+      {
+       "at": 1796048352469,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 5
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 5,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "underhand-lat-pulldown",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796048467383,
+       "done": true,
+       "r": 10,
+       "w": 45
+      },
+      {
+       "at": 1796048683831,
+       "done": true,
+       "r": 10,
+       "w": 45
+      },
+      {
+       "at": 1796048823560,
+       "done": true,
+       "r": 8,
+       "w": 45
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 45,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "deadbug-hold",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796049158514,
+       "done": true,
+       "r": 10,
+       "w": null
+      },
+      {
+       "at": 1796049278773,
+       "done": true,
+       "r": 10,
+       "w": null
+      },
+      {
+       "at": 1796049453261,
+       "done": true,
+       "r": 10,
+       "w": null
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": null,
+      "reps": 10,
+      "rest": 60,
+      "sets": 3
+     }
+    },
+    {
+     "easy": true,
+     "ex": "lateral-raise",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796049591567,
+       "done": true,
+       "r": 10,
+       "w": 4
+      },
+      {
+       "at": 1796049708765,
+       "done": true,
+       "r": 10,
+       "w": 4
+      },
+      {
+       "at": 1796049840780,
+       "done": true,
+       "r": 10,
+       "w": 4
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 4,
+      "reps": 10,
+      "rest": 60,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "leg-press",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796051448130,
+       "done": true,
+       "r": 10,
+       "w": 100
+      },
+      {
+       "at": 1796051542387,
+       "done": true,
+       "r": 10,
+       "w": 110
+      },
+      {
+       "at": 1796051642448,
+       "done": true,
+       "r": 10,
+       "w": 110
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 80,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "seated-cable-row",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796049993709,
+       "done": true,
+       "r": 10,
+       "w": 30
+      },
+      {
+       "at": 1796050161932,
+       "done": true,
+       "r": 10,
+       "w": 35
+      },
+      {
+       "at": 1796050275926,
+       "done": true,
+       "r": 10,
+       "w": 40
+      }
+     ],
+     "ss": "row-facepull",
+     "target": {
+      "load": 25,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "face-pull",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796050088124,
+       "done": true,
+       "r": 12,
+       "w": 12.5
+      },
+      {
+       "at": 1796050216991,
+       "done": true,
+       "r": 12,
+       "w": 15
+      },
+      {
+       "at": 1796050367712,
+       "done": true,
+       "r": 12,
+       "w": 17.5
+      }
+     ],
+     "ss": "row-facepull",
+     "target": {
+      "load": 15,
+      "reps": 12,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "cable-trunk-twist",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796050585864,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
+      },
+      {
+       "at": 1796050785001,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
+      },
+      {
+       "at": 1796051060030,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 17.5,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "kinesis-chest-press",
+     "note": "",
+     "sets": [
+      {
+       "at": 1796051768625,
+       "done": true,
+       "r": 10,
+       "w": 8
+      },
+      {
+       "at": 1796051878666,
+       "done": true,
+       "r": 10,
+       "w": 8
+      },
+      {
+       "at": 1796052069368,
+       "done": true,
+       "r": 10,
+       "w": 8
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 5,
+      "reps": 10,
+      "rest": 60,
+      "sets": 3
+     }
+    }
+   ],
+   "note": "",
+   "start": 1796047474110,
+   "u": 1796052072678
   }
  ],
  "targetLog": [
@@ -2267,20 +2596,34 @@
    "k": "load",
    "t": 1795700754115,
    "to": 15
+  },
+  {
+   "ex": "face-pull",
+   "from": 12.5,
+   "k": "load",
+   "t": 1796050089079,
+   "to": 15
+  },
+  {
+   "ex": "cable-trunk-twist",
+   "from": 15,
+   "k": "load",
+   "t": 1796050416894,
+   "to": 17.5
   }
  ],
  "targets": {
   "cable-trunk-twist": {
-   "load": 15,
-   "u": 1795700754115
+   "load": 17.5,
+   "u": 1796050416894
   },
   "curl-to-press": {
    "load": 7,
    "u": 1793376009216
   },
   "face-pull": {
-   "load": 12.5,
-   "u": 1793373981786
+   "load": 15,
+   "u": 1796050089079
   },
   "underhand-lat-pulldown": {
    "load": 45,
