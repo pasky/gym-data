@@ -2552,6 +2552,269 @@
    "note": "",
    "start": 1796047474110,
    "u": 1796057315264
+  },
+  {
+   "end": 1797537858587,
+   "id": "mxrxs5pz0r2ka",
+   "items": [
+    {
+     "ex": "goblet-step-up",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797534810039,
+       "done": true,
+       "r": 8,
+       "r2": 8,
+       "w": 12
+      },
+      {
+       "at": 1797534912575,
+       "done": true,
+       "r": 8,
+       "r2": 8,
+       "w": 12
+      },
+      {
+       "at": 1797535233276,
+       "done": true,
+       "r": 8,
+       "r2": 8,
+       "w": 12
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 6,
+      "reps": 8,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "lat-pulldown",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797535408369,
+       "done": true,
+       "r": 10,
+       "w": 45
+      },
+      {
+       "at": 1797535537170,
+       "done": true,
+       "r": 10,
+       "w": 45
+      },
+      {
+       "at": 1797535651240,
+       "done": true,
+       "r": 6,
+       "w": 45
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 35,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "cable-trunk-twist",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797535805301,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
+      },
+      {
+       "at": 1797535996781,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
+      },
+      {
+       "at": 1797536165118,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 17.5,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "seated-cable-row",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797536287812,
+       "done": true,
+       "r": 10,
+       "w": 35
+      },
+      {
+       "at": 1797536440647,
+       "done": true,
+       "r": 10,
+       "w": 35
+      },
+      {
+       "at": 1797536670851,
+       "done": true,
+       "r": 10,
+       "w": 35
+      }
+     ],
+     "ss": "row-facepull",
+     "target": {
+      "load": 25,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "face-pull",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797536373500,
+       "done": true,
+       "r": 12,
+       "w": 15
+      },
+      {
+       "at": 1797536508504,
+       "done": true,
+       "r": 12,
+       "w": 15
+      },
+      {
+       "at": 1797536747854,
+       "done": true,
+       "r": 12,
+       "w": 15
+      }
+     ],
+     "ss": "row-facepull",
+     "target": {
+      "load": 15,
+      "reps": 12,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "leg-press",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797537097013,
+       "done": true,
+       "r": 10,
+       "w": 110
+      },
+      {
+       "at": 1797537098089,
+       "done": true,
+       "r": 10,
+       "w": 110
+      },
+      {
+       "at": 1797537098739,
+       "done": true,
+       "r": 10,
+       "w": 110
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 80,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "lateral-raise",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797537267786,
+       "done": true,
+       "r": 10,
+       "w": 4
+      },
+      {
+       "at": 1797537371428,
+       "done": true,
+       "r": 10,
+       "w": 4
+      },
+      {
+       "at": 1797537479792,
+       "done": true,
+       "r": 10,
+       "w": 4
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 4,
+      "reps": 10,
+      "rest": 60,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "machine-shoulder-press",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797537631309,
+       "done": true,
+       "r": 10,
+       "w": 10
+      },
+      {
+       "at": 1797537728465,
+       "done": true,
+       "r": 8,
+       "w": 10
+      },
+      {
+       "at": 1797537812455,
+       "done": true,
+       "r": 5,
+       "w": 10
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 10,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    }
+   ],
+   "note": "Started nice but exhausted quickly (recovering from virosis)",
+   "start": 1797534755063,
+   "u": 1797537858587
   }
  ],
  "targetLog": [
