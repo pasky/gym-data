@@ -2815,6 +2815,99 @@
    "note": "Started nice but exhausted quickly (recovering from virosis)",
    "start": 1797534755063,
    "u": 1797537858587
+  },
+  {
+   "end": null,
+   "id": "mxt00o6thucdr",
+   "items": [
+    {
+     "ex": "landmine-press",
+     "note": "",
+     "sets": [
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      },
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      },
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 5,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "leg-press",
+     "note": "",
+     "sets": [
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      },
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      },
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 80,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "one-arm-db-row",
+     "note": "",
+     "sets": [
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      },
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      },
+      {
+       "done": false,
+       "r": null,
+       "w": null
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 14,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    }
+   ],
+   "note": "",
+   "start": 1797598977653,
+   "u": 1797599054970
   }
  ],
  "targetLog": [
