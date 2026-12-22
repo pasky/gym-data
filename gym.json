@@ -1,7 +1,12 @@
 {
  "deleted": {},
  "format": "gym-log",
- "notes": {},
+ "notes": {
+  "cable-trunk-twist": {
+   "t": "",
+   "u": 1797957424387
+  }
+ },
  "sessions": [
   {
    "end": 1790348829185,
@@ -2910,7 +2915,7 @@
    "u": 1797599054970
   },
   {
-   "end": null,
+   "end": 1797959713867,
    "id": "mxyvsvtfbsbpg",
    "items": [
     {
@@ -3014,22 +3019,28 @@
     },
     {
      "ex": "cable-trunk-twist",
-     "note": "",
+     "note": "Kinesis! Mirror. Hands outstretched, no ball. Paty ve stejné rovině. Fast outwards, hold, slow inwards. And NO PELVIS MOVEMENT.",
      "sets": [
       {
-       "done": false,
-       "r": null,
-       "w": null
+       "at": 1797957480665,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 17.5
       },
       {
-       "done": false,
-       "r": null,
-       "w": null
+       "at": 1797957484756,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 5
       },
       {
-       "done": false,
-       "r": null,
-       "w": null
+       "at": 1797957714371,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 5
       }
      ],
      "ss": "",
@@ -3039,11 +3050,107 @@
       "rest": 90,
       "sets": 3
      }
+    },
+    {
+     "ex": "kinesis-chest-press",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797957891460,
+       "done": true,
+       "r": 10,
+       "w": 8
+      },
+      {
+       "at": 1797958060109,
+       "done": true,
+       "r": 10,
+       "w": 8
+      },
+      {
+       "at": 1797958191943,
+       "done": true,
+       "r": 10,
+       "w": 8
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 5,
+      "reps": 10,
+      "rest": 60,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "one-arm-db-row",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797958619173,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 14
+      },
+      {
+       "at": 1797958621068,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 14
+      },
+      {
+       "at": 1797958849022,
+       "done": true,
+       "r": 10,
+       "r2": 10,
+       "w": 14
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 14,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
+    },
+    {
+     "ex": "underhand-lat-pulldown",
+     "note": "",
+     "sets": [
+      {
+       "at": 1797959175213,
+       "done": true,
+       "r": 6,
+       "w": 40
+      },
+      {
+       "at": 1797959378209,
+       "done": true,
+       "r": 10,
+       "w": 40
+      },
+      {
+       "at": 1797959709675,
+       "done": true,
+       "r": 10,
+       "w": 40
+      }
+     ],
+     "ss": "",
+     "target": {
+      "load": 45,
+      "reps": 10,
+      "rest": 90,
+      "sets": 3
+     }
     }
    ],
    "note": "",
    "start": 1797954692883,
-   "u": 1797956375479
+   "u": 1797959713872
   }
  ],
  "targetLog": [
